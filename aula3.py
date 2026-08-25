@@ -56,6 +56,6 @@ print(r"leandro \"lemes\"")
 # ============================================================
 
 # Uma maneira simples de evitar o uso do caractere de escape
-# é utilizar aspas simples e duplas na mesma string.
+# é utilizar aspas simples e duplas na mesma string
 
 print('leandro "lemes"')
