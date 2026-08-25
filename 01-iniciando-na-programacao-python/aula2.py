@@ -9,7 +9,7 @@ do print().
 # PARÂMETRO SEP
 # ============================================================
 
-# O sep define o que será colocado entre os argumentos
+# O sep define o que será colocado entre os argumentos.
 
 print(56, 78, sep="2")
 print(9, 10, sep="-")
