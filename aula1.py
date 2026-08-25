@@ -9,7 +9,7 @@ Podem ocupar múltiplas linhas e são escritas utilizando três aspas.
 # COMENTÁRIOS
 # ============================================================
 
-# O símbolo "#" é utilizado para criar comentários de uma linha.
+# O símbolo "#" é utilizado para criar comentários de uma linha
 
 # Comentário em uma linha.
 print(123)
