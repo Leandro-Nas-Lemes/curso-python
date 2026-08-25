@@ -9,7 +9,7 @@ aspas, caracteres de escape e raw strings.
 # INT - NÚMEROS INTEIROS
 # ============================================================
 
-# int representa números inteiros.
+# int representa números inteiros
 
 print(123)
 print(56)
